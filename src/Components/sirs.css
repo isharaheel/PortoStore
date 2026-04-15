@@ -1,0 +1,31 @@
+/* hide indicators by default */
+.carousel-indicators {
+  display: none;
+}
+
+/* show indicators between 300px – 1000px */
+@media (max-width: 1000px) and (min-width: 300px) {
+  .carousel-indicators {
+    display: flex !important;
+    justify-content: center;
+    gap: 8px;
+  }
+  .cards{
+    width: 90%;
+    height: 30vh;
+  }
+
+  /* sab indicators BLUE default */
+  .carousel-indicators button {
+    border-radius: 100%;
+    width: 20px !important;
+    height: 20px !important;
+    background-color: gray!important; /* default sab blue */
+    border: none;
+  }
+
+  /* sirf active image ka indicator PINK */
+  .carousel-indicators .active {
+    background-color: gray;
+  }
+}
